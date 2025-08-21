@@ -1,0 +1,209 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f0f2f5;
+  color: #222;
+  scroll-behavior: smooth;
+  padding-top: 70px; /* espaço para navbar fixa */
+}
+
+/* Navbar custom */
+.navbar {
+  background-color: #1f3a4d; /* azul petróleo escuro */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+  padding: 0.8rem 2rem;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1030;
+}
+.navbar-brand {
+  font-weight: 600;
+  color: #f5f7fa;
+  font-size: 1.8rem;
+  letter-spacing: 1.2px;
+}
+.navbar-nav .nav-link {
+  color: #cfd8dc;
+  font-weight: 500;
+  margin-left: 1rem;
+  transition: color 0.3s;
+}
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: #82a3b8;
+}
+.navbar-toggler {
+  border-color: #f5f7fa;
+}
+.navbar-toggler-icon {
+  filter: invert(90%);
+}
+
+/* Sobre Mim */
+#about {
+  background: #ffffff;
+  padding: 60px 15px;
+  max-width: 1100px;
+  margin: 0 auto 60px auto;
+  border-radius: 8px;
+  box-shadow: 0 8px 25px rgba(31, 58, 77, 0.15);
+}
+#about .about-img {
+  max-width: 320px;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(31, 58, 77, 0.3);
+  object-fit: cover;
+  width: 100%;
+  height: auto;
+}
+#about h2 {
+  font-weight: 600;
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+  color: #1f3a4d;
+}
+#about p {
+  font-size: 1.15rem;
+  line-height: 1.6;
+  color: #444;
+}
+
+/* Projetos */
+#projects {
+  max-width: 1100px;
+  margin: 0 auto 80px auto;
+  padding: 0 15px;
+}
+#projects h2 {
+  text-align: center;
+  font-weight: 600;
+  font-size: 2.8rem;
+  color: #1f3a4d;
+  margin-bottom: 40px;
+}
+.card {
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(31, 58, 77, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  background: #fff;
+}
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(31, 58, 77, 0.3);
+}
+.card-img-top {
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+  height: 180px;
+  object-fit: cover;
+}
+.card-title {
+  color: #1f3a4d;
+  font-weight: 600;
+  font-size: 1.4rem;
+}
+.card-text {
+  color: #555;
+  min-height: 60px;
+}
+.btn-primary {
+  background-color: #1f3a4d;
+  border: none;
+  transition: background-color 0.3s ease;
+}
+.btn-primary:hover {
+  background-color: #16303d;
+}
+
+/* Contato */
+#contact {
+  max-width: 600px;
+  margin: 0 auto 60px auto;
+  background: #fff;
+  padding: 50px 30px;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(31, 58, 77, 0.12);
+}
+#contact h2 {
+  font-weight: 600;
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  color: #1f3a4d;
+  text-align: center;
+}
+label {
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #444;
+}
+input, textarea {
+  border-radius: 6px;
+  border: 1.5px solid #ccc;
+  padding: 10px 15px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+  resize: none;
+  background: #fafafa;
+  color: #222;
+}
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #1f3a4d;
+  box-shadow: 0 0 8px rgba(31, 58, 77, 0.3);
+}
+button[type="submit"] {
+  margin-top: 15px;
+  width: 100%;
+  background-color: #1f3a4d;
+  color: #f5f7fa;
+  font-weight: 600;
+  font-size: 1.15rem;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  transition: background-color 0.3s;
+  cursor: pointer;
+}
+button[type="submit"]:hover {
+  background-color: #16303d;
+}
+
+/* Footer simples */
+footer {
+  text-align: center;
+  padding: 20px 10px;
+  color: #666;
+  font-size: 0.9rem;
+  background: #f0f2f5;
+  margin-top: 50px;
+  border-top: 1px solid #ddd;
+}
+
+footer .social-icons {
+  margin-bottom: 10px;
+}
+
+footer .social-icons a {
+  color: #1f3a4d;
+  font-size: 1.8rem;
+  margin: 0 15px;
+  transition: color 0.3s ease;
+}
+
+footer .social-icons a:hover {
+  color: #16303d;
+}
+
+/* Responsividade */
+@media (max-width: 991px) {
+  #about .row {
+    flex-direction: column-reverse;
+    align-items: center;
+    text-align: center;
+  }
+  #about .about-img {
+    max-width: 260px;
+    margin-bottom: 25px;
+  }
+}
